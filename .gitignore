@@ -15,7 +15,6 @@ pip-wheel-metadata/
 venv/
 env/
 ENV/
-.python-version
 
 # --- Node / JS ---
 node_modules/
